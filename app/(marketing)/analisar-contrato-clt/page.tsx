@@ -4,9 +4,9 @@ import { buildPageMetadata } from "@/lib/seo";
 import { personaVariantsByCanonical } from "@/lib/seo/programmatic-seo-data";
 
 export const metadata = buildPageMetadata({
-  title: "Analisar contrato CLT com IA — antes de assinar | PDFIA",
+  title: "Analisar Contrato CLT com IA Grátis: Salário e Jornada | PDFIA",
   description:
-    "Receba o contrato CLT pra assinar e queira entender em minutos o que está ali? Salário, jornada, benefícios, aviso prévio e cláusulas que costumam pegar — a IA lê e organiza pra você. Não substitui assessoria trabalhista.",
+    "Contrato CLT pra assinar? A IA lê o PDF e mostra salário, jornada, benefícios e aviso prévio em segundos. Grátis, sem cadastro, até 10 páginas.",
   path: "/analisar-contrato-clt",
 });
 
